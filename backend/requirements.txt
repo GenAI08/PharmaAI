@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+pandas
+scikit-learn
+xgboost
+shap
+openai
+langchain
+faiss-cpu
+sqlalchemy
+xlrd>=2.0.1
+prophet
+tensorflow
+statsmodels
+python-multipart
